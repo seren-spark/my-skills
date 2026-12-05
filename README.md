@@ -2,7 +2,7 @@
 
 可复用的 Agent Skills。每个技能在 `skills/` 下有自己的文件夹。
 
-- [中文技术面试答法](skills/technical-interview-answers/SKILL.md) · 用可直接口述的方式整理原理题、项目题、排查题和面试追问。
+- [面试口述稿](skills/technical-interview-answers/SKILL.md) · 把常见面试题、八股和面试官追问改写成可以直接背诵的回答，覆盖自我介绍、行为题、岗位动机和专业知识题。
 
 ## 安装到 Codex
 
@@ -12,7 +12,7 @@
 npx skills add seren-spark/my-skills --skill '*' -a codex -g
 ```
 
-只安装中文技术面试答法。
+只安装面试口述稿。
 
 ```bash
 npx skills add seren-spark/my-skills --skill technical-interview-answers -a codex -g
