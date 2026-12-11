@@ -1,5 +1,5 @@
 ---
-name: git-technical-highlights
+name: find-technical-highlights
 description: Review Git history for technical case studies and résumé highlights. Use when asked to 从提交中找技术亮点, assess a project's engineering decisions and evidence, or distinguish proven results from follow-up proposals.
 ---
 
