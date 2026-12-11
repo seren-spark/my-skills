@@ -3,7 +3,7 @@ name: git-technical-highlights
 description: Review Git history for technical case studies and résumé highlights. Use when asked to 从提交中找技术亮点, assess a project's engineering decisions and evidence, or distinguish proven results from follow-up proposals.
 ---
 
-# Git 历史技术亮点
+# 技术亮点寻找
 
 评估范围内所有作者的提交。默认用中文报告。只统计已经落地且证据充分的案例，达标数量可以为零。
 
