@@ -1,0 +1,4 @@
+interface:
+  display_name: "实习经历深挖"
+  short_description: "从日常开发和联调中挖掘真实贡献，写成简历要点和面试口述稿"
+  default_prompt: "请用 $internship-highlights 追问我实习中做过的具体事情，把最值得讲的一件整理成简历要点和面试口述稿。"
